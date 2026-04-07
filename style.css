@@ -1,0 +1,68 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: black;
+}
+header{
+    background-color: black;
+    padding: 12px 20px;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+}
+nav{
+    width: 60%;
+    
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-left:auto ;
+}
+ header a{
+    color: white;
+    transition: 0.3s;
+}
+  header a:hover{
+    color: gold;
+}
+.aloqa{
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+text-align: center;
+}
+ header button{
+border-radius: 25px ;
+padding: 8px 16px;
+border: none;
+background-color: transparent;
+color: white;
+ border: 1px solid gold;
+}
+header button:hover{
+    background-color: gold;
+    transition: 0.3s;
+}
+/*  header tugadi*/
+
+
+/* hero boshlandi*/
+#hero{
+    background-image: url(https://www.ocard.eu/uploads/sections/1084/original.png);
+    height: 100vh;
+    background-size: cover;
+}
+#text{
+    color: gold;
+      font-family: "Tangerine", cursive;
+      font-size: 90px;
+      text-align: center;
+      font-style: italic;
+      padding: 20px 0px;
+}
